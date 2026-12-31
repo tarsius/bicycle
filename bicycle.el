@@ -244,17 +244,17 @@ only one state, EMPTY, and cycling does nothing."
           (setq this-command 'outline-cycle-children))
          ((and (not (derived-mode-p 'outline-mode))
                (bicycle--maybe-cycle
-                'outline-cycle-children 'outline-cycle-headings
-                #'bicycle--non-code-children-p
-                #'outline-show-children
-                eoh eos))
+                 'outline-cycle-children 'outline-cycle-headings
+                 #'bicycle--non-code-children-p
+                 #'outline-show-children
+                 eoh eos))
           (bicycle--message "HEADINGS"))
          ((and (not (derived-mode-p 'outline-mode))
                (bicycle--maybe-cycle
-                'outline-cycle-headings 'outline-cycle-branches
-                (lambda () (not (bicycle--code-level-p)))
-                #'outline-show-branches
-                eoh eos))
+                 'outline-cycle-headings 'outline-cycle-branches
+                 (lambda () (not (bicycle--code-level-p)))
+                 #'outline-show-branches
+                 eoh eos))
           (bicycle--message "BRANCHES"))
          ((eq last-command 'outline-cycle-branches)
           (outline-show-subtree)
