@@ -1,12 +1,12 @@
 ;;; bicycle.el --- Cycle outline and code visibility  -*- lexical-binding:t -*-
 
-;; Copyright (C) 2018-2026 Jonas Bernoulli
+;; Copyright (C) 2018-2027 Jonas Bernoulli
 
 ;; Author: Jonas Bernoulli <emacs.bicycle@jonas.bernoulli.dev>
 ;; Homepage: https://github.com/tarsius/bicycle
 ;; Keywords: outlines
 
-;; Package-Version: 1.2.1
+;; Package-Version: 1.2.2
 ;; Package-Requires: (
 ;;     (emacs  "28.1")
 ;;     (compat "31.1"))
